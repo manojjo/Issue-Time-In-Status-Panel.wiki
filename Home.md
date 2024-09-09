@@ -23,4 +23,4 @@ We rely on Jira Cloud’s security mechanisms and adhere to Atlassian's best pra
 As the user, you have full control over your Jira data. The app does not alter any data and operates with minimal access required to retrieve and display status change data. You can uninstall the app at any time to stop data access.
 
 ### 7. Contact Information
-If you have any concerns about privacy or data security, feel free to reach out via email: [your-email@example.com].
+If you have any concerns about privacy or data security, feel free to reach out via email: [MJ Jugad Apps Support](mailto:support@mj-jugad-apps.atlassian.net).
