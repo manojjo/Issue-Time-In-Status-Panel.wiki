@@ -6,6 +6,9 @@
 
 ## Features
 
+<img width="415" alt="Screenshot 2024-09-12 at 5 25 00 PM" src="https://github.com/user-attachments/assets/830cc71a-f63d-49d8-9bf9-4a97e221e5a4">
+
+
 ### 1. Status Change History
 - **Quick Access**: View all status transitions directly within the issue panel.
 - **Time Spent in Status**: For each status change, the app displays the time an issue spent in the previous status before transitioning.
