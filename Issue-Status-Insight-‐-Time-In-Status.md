@@ -6,9 +6,7 @@
 
 ## Features
 
-<img width="519" alt="image" src="https://github.com/user-attachments/assets/e09ea3f4-9568-4128-866e-967e3de73bea">
-<img width="580" alt="image" src="https://github.com/user-attachments/assets/fea5e2e9-c0e1-407d-80f3-9743f1f55300">
-<img width="585" alt="image" src="https://github.com/user-attachments/assets/1797138b-47d2-49ee-9a48-a6547bd475bf">
+<img width="519" alt="image" src="https://github.com/user-attachments/assets/e09ea3f4-9568-4128-866e-967e3de73bea"> <img width="580" alt="image" src="https://github.com/user-attachments/assets/fea5e2e9-c0e1-407d-80f3-9743f1f55300"> <img width="585" alt="image" src="https://github.com/user-attachments/assets/1797138b-47d2-49ee-9a48-a6547bd475bf">
 
 
 
