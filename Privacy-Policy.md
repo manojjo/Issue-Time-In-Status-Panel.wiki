@@ -5,20 +5,20 @@ Issue Status Insight is designed to enhance your Jira experience by providing de
 The app does not collect any personal data beyond what is necessary to deliver these insights within your Jira workspace.
 ### 2. Information We Collect
 We only collect data that is required for the app’s core functionality, including:
-Issue Status Data: Time spent in each status, transitions between statuses, and other related metadata.
-Jira User Information: Information about users involved in status changes, such as display names and timestamps of actions.
-Jira Issue Context: Information about the Jira issues in which the app is installed and operating, such as issue keys and issue types.
+* **Issue Status Data**: Time spent in each status, transitions between statuses, and other related metadata.
+* **Jira User Information**: Information about users involved in status changes, such as display names and timestamps of actions.
+* **Jira Issue Context**: Information about the Jira issues in which the app is installed and operating, such as issue keys and issue types.
 All data collected is limited to your Jira environment and is never transferred outside of it.
 ### 3. How We Use Information
 The data collected is used solely to:
-Display time spent in each issue status.
-Calculate and display the time between status transitions.
-Provide insights into the status history of individual Jira issues.
+* Display time spent in each issue status.
+* Calculate and display the time between status transitions.
+* Provide insights into the status history of individual Jira issues.
 Issue Status Insight does not store or transmit personal information outside of the Jira platform. We do not use collected data for any purpose other than delivering the features of the app.
 ### 4. Data Sharing and Disclosure
 We do not share, sell, or disclose your personal data to third parties. Data processed by Issue Status Insight is only available within your Jira environment. The app uses the following Atlassian permissions:
-read:jira-work: Allows the app to read Jira issue data, including issue statuses and transitions.
-read:jira-user: Allows the app to access user details related to issue status changes (e.g., display name of the person making a status change).
+* read:jira-work: Allows the app to read Jira issue data, including issue statuses and transitions.
+* read:jira-user: Allows the app to access user details related to issue status changes (e.g., display name of the person making a status change).
 The app operates entirely within the Atlassian ecosystem, using the secure API access provided by Atlassian to read and display relevant data.
 ### 5. Data Security
 We take appropriate security measures to protect your data within Jira. All data processing happens within the Atlassian infrastructure using their secure API. No data is stored outside of Jira, and no personally identifiable information is transmitted to external services or databases.
