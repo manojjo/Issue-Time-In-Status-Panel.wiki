@@ -30,7 +30,7 @@ This Agreement is effective from the time You install the App until terminated. 
 ### 9. Updates
 We may, from time to time, provide updates or enhancements to the App. You agree to install any such updates promptly to ensure the continued functionality and security of the App.
 ### 10. Governing Law
-This Agreement shall be governed by and construed in accordance with the laws of [Insert Jurisdiction], without regard to its conflict of law provisions.
+This Agreement shall be governed by and construed in accordance with the laws of the State of Georgia of the United States of America(USA), without regard to its conflict of law provisions.
 ### 11. Entire Agreement
 This Agreement constitutes the entire understanding between You and Us regarding the use of the App and supersedes any prior agreements or understandings, whether written or oral, regarding the App.
 ### 12. Contact Information
