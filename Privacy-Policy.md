@@ -19,6 +19,7 @@ Issue Status Insight does not store or transmit personal information outside of 
 We do not share, sell, or disclose your personal data to third parties. Data processed by Issue Status Insight is only available within your Jira environment. The app uses the following Atlassian permissions:
 * read:jira-work: Allows the app to read Jira issue data, including issue statuses and transitions.
 * read:jira-user: Allows the app to access user details related to issue status changes (e.g., display name of the person making a status change).
+
 The app operates entirely within the Atlassian ecosystem, using the secure API access provided by Atlassian to read and display relevant data.
 ### 5. Data Security
 We take appropriate security measures to protect your data within Jira. All data processing happens within the Atlassian infrastructure using their secure API. No data is stored outside of Jira, and no personally identifiable information is transmitted to external services or databases.
