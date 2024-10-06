@@ -6,7 +6,9 @@
 
 ## Features
 
-<img width="415" alt="Screenshot 2024-09-12 at 5 25 00 PM" src="https://github.com/user-attachments/assets/830cc71a-f63d-49d8-9bf9-4a97e221e5a4">
+<img width="519" alt="image" src="https://github.com/user-attachments/assets/e09ea3f4-9568-4128-866e-967e3de73bea">
+<img width="580" alt="image" src="https://github.com/user-attachments/assets/fea5e2e9-c0e1-407d-80f3-9743f1f55300">
+
 
 
 ### 1. Status Change History
