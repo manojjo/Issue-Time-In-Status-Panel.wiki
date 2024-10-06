@@ -14,6 +14,7 @@ The data collected is used solely to:
 * Display time spent in each issue status.
 * Calculate and display the time between status transitions.
 * Provide insights into the status history of individual Jira issues.
+
 Issue Status Insight does not store or transmit personal information outside of the Jira platform. We do not use collected data for any purpose other than delivering the features of the app.
 ### 4. Data Sharing and Disclosure
 We do not share, sell, or disclose your personal data to third parties. Data processed by Issue Status Insight is only available within your Jira environment. The app uses the following Atlassian permissions:
