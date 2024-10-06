@@ -1,7 +1,7 @@
 # End User License Agreement (EULA)
 _Issue Status Insight_
 _Version 1.0_
-### Effective Date: [Insert Date]
+### Effective Date: 10/06/2024
 This End User License Agreement (“Agreement”) is a legal agreement between you (either an individual or a single entity) (“End User” or “You”) and [MJ Jugad Apps](support@mj-jugad-apps.atlassian.net) ("Provider", "we", "us", or "our"), the developer of the Issue Status Insight app (“App”), for the use of the App available via the Atlassian Marketplace.
 By installing, accessing, or otherwise using the App, You agree to be bound by the terms of this Agreement. If You do not agree to the terms of this Agreement, You may not install, access, or use the App.
 ### 1. Grant of License
