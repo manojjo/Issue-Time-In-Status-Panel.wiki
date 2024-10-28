@@ -32,4 +32,4 @@ You have control over your Jira data. Since Issue Status Insight only reads data
 We may update this Privacy Policy from time to time to reflect changes in our app or changes in data privacy laws. Any updates will be posted within the Atlassian Marketplace listing for Issue Status Insight.
 
 ### 9. Contact Information
-If you have any concerns about privacy or data security, feel free to reach out via email: [MJ Jugad Apps Support](mailto:support@mj-jugad-apps.atlassian.net).
+If you have any concerns about privacy or data security, feel free to reach out via email: [MJ Jugaad Apps Support](mailto:support@mj-jugad-apps.atlassian.net).
