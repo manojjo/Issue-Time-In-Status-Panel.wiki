@@ -47,6 +47,6 @@ Jira doesn’t provide an easy way to track how long an issue spends in each sta
 
 ## Support
 
-If you encounter any issues or have questions, feel free to reach out to our support team at [MJ Jugad Apps Support](mailto:support@mj-jugad-apps.atlassian.net).
+If you encounter any issues or have questions, feel free to reach out to our support team at [MJ Jugaad Apps Support](mailto:support@mj-jugad-apps.atlassian.net).
 
 ---
